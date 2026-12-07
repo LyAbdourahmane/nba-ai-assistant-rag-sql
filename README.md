@@ -6,7 +6,7 @@
 
 ## **1. Présentation du projet**
 
-Ce projet a été réalisé dans le cadre du d'un apprentissage.  
+Ce projet a été réalisé pendant ma formation en data science.  
 Il s’agit d’un **assistant IA complet**, capable de :
 
 - répondre à des questions **basées sur des documents PDF** (RAG)
