@@ -198,5 +198,5 @@ Dashboard :
 # 👤 **Auteur**
 
 **Abdourahamane LY**  
-Data Scientist — MSc AI for Business  
+Data Scientist, MSc AI for Business  
 Spécialiste RAG, MLOps, NLP, Computer Vision
